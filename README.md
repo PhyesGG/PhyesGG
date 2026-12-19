@@ -18,7 +18,9 @@ translated by a local LLM, everything pushed to a single Discord channel.
 <br clear="right">
 
 **Also** — [InHouse](https://inhouse.dpm.lol/play), a League of Legends in-house community (EUW) spread over several Discord servers.
-I built and run its moderation bot: tickets behind a multilingual FAQ (EN/FR/ES), each player's ticket history shown to staff,
+I was one of its four admins: moderation rules and sanctions, ban appeals, staff coordination and onboarding,
+server structure and permissions, player reports and disputes, all handled together with the rest of the admin team.
+I also built and ran its moderation bot: tickets behind a multilingual FAQ (EN/FR/ES), each player's ticket history shown to staff,
 HTML transcripts, roles and bans synced across servers, brand-new accounts filtered on arrival.
 Node.js, self-hosted with systemd. **[Play on InHouse →](https://inhouse.dpm.lol/play)**
 
