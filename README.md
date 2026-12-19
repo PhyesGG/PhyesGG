@@ -17,13 +17,9 @@ translated by a local LLM, everything pushed to a single Discord channel.
 
 <br clear="right">
 
-**Lately**
-
-- **InHouse Mod**: Discord bot for a League of Legends community (EUW) spread over several servers.
-  Ticket system with a multilingual FAQ (EN/FR/ES) shown before the form, player history on each ticket and HTML transcripts;
-  roles and bans synced across servers; new accounts filtered on arrival. Node.js, systemd.
-- **Boussole**: personal assistant on my Proxmox homelab. Morning brief built from mail and calendar, an admin vault
-  for documents (PDF + OCR), evening check-in and weekly review, push notifications through ntfy.
-  Python (FastAPI, SQLite), systemd timers, Claude, secrets encrypted with systemd-creds.
+**Also** — [InHouse](https://inhouse.dpm.lol/play), a League of Legends in-house community (EUW) spread over several Discord servers.
+I built and run its moderation bot: tickets behind a multilingual FAQ (EN/FR/ES), each player's ticket history shown to staff,
+HTML transcripts, roles and bans synced across servers, brand-new accounts filtered on arrival.
+Node.js, self-hosted with systemd. **[Play on InHouse →](https://inhouse.dpm.lol/play)**
 
 <sub>Most of my work runs self-hosted, so the contribution graph only tells part of the story.</sub>
