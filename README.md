@@ -18,6 +18,8 @@ translated by a local LLM, everything pushed to a single Discord channel.
 <br clear="right">
 
 **Also** — [InHouse](https://inhouse.dpm.lol/play), a League of Legends in-house community (EUW) spread over several Discord servers.
+Made possible with the help of [DPM](https://dpm.lol/), who helped us obtain a Riot Tournament API key,
+which meant working closely with Riot Games on the project.
 I was one of its four admins: moderation rules and sanctions, ban appeals, staff coordination and onboarding,
 server structure and permissions, player reports and disputes, all handled together with the rest of the admin team.
 I also built and ran its moderation bot: tickets behind a multilingual FAQ (EN/FR/ES), each player's ticket history shown to staff,
